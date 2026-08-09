@@ -4,7 +4,7 @@ Happy Paws Veterinary Clinic relies on paper-based workflows that slow down dail
 
 ---
 
-## Project Solution: Happy Paws Care Central
+## Project Solution
 
 Happy Paws Care Central is a streamlined, lightweight internal web application designed specifically for clinic staff (Receptionists, Veterinarians, and Clinic Managers) to digitize daily clinic operations. It provides a single dashboard to manage pet profiles, owner details, appointment logs, and preventative care schedules.
 
