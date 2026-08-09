@@ -1,4 +1,4 @@
-# 🐾Welcome to the Happy Paws Care Central Wiki
+# 🐾Happy Paws Care Central Wiki
 
 Welcome to the central documentation repository for Happy Paws Care Central—a lightweight internal web management system built for Happy Paws Veterinary Clinic.
 
