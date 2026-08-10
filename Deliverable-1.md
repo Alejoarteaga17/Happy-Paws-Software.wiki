@@ -114,18 +114,18 @@ The Happy Paws Care Central project follows a structured 17-week iterative devel
 
 </details>
 
-## MVP Scope - Using IN, OUT, LATER, UNKNOWN framework
+## 4. MVP Scope - Using IN, OUT, LATER, UNKNOWN framework
 
-## ⁠SoW using Lab 01 format
+## 5. ⁠SoW using Lab 01 format
 
-## GitHub Issues - General Backlog, user stories, acceptance criteria
+## 6. GitHub Issues - General Backlog, user stories, acceptance criteria
 
-## Architecture diagram
+## 7. Architecture diagram
 
-## Diagram of use cases
+## 8. Diagram of use cases
 
-## Component diagram
+## 9. Component diagram
 
-## ⁠Data model - Entity relationship diagram
+## ⁠10. Data model - Entity relationship diagram
 
-## UI Mockups
+## 11. UI Mockups
