@@ -116,6 +116,52 @@ The Happy Paws Care Central project follows a structured 17-week iterative devel
 
 ## 4. MVP Scope - Using IN, OUT, LATER, UNKNOWN framework
 
+---
+
+### 1. IN (In Scope — Current MVP)
+
+Features and deliverables that are essential to replace paper-based workflows and will be designed, developed, tested, and deployed in this project phase:
+
+*   **Pet & Owner Profile Management:** Centralized repository to create, update, and search client records linked to pets via owner name, phone number, or pet tag.
+*   **Appointment Logging & Clinical Notes:** Standardized entry forms to record visit reasons, clinical diagnoses, treatment history, and veterinarian notes.
+*   **Vaccination & Care Tracking Module:** Dashboard interface highlighting upcoming, current, and overdue vaccinations or follow-up clinical actions.
+*   **Role-Based Access Control (RBAC):** Tailored views and permission sets for Receptionists, Veterinarians, and Clinic Managers.
+*   **Operational & QA Documentation:** Comprehensive test cases, operational guides, and sensitive data handling protocols for system validation.
+
+---
+
+### 2. OUT (Out of Scope — Explicitly Excluded)
+
+Capabilities that are strictly excluded from the current scope to ensure project focus and prevent schedule disruption:
+
+*   **E-Commerce & Financial Billing:** Payment gateway integrations, product sales, point-of-sale (POS) systems, or inventory management.
+*   **Telemedicine & Virtual Care:** Direct video consultation tools, remote pet monitoring, or client-facing live messaging systems.
+*   **Automated External Messaging Infrastructure:** Third-party API integrations (e.g., Twilio, SendGrid) for sending automated SMS or email reminders (*only static UI placeholders will be included*).
+*   **Complex Compliance Tools:** Advanced regulatory audit suites or full HIPAA/GDPR enterprise compliance tools.
+
+---
+
+### 3. LATER (Post-MVP — Future Roadmap)
+
+Features deferred to subsequent development cycles following successful deployment and stakeholder validation of the core MVP:
+
+*   **Automated Client Reminders:** Active SMS and email notification service for upcoming appointments and due vaccinations.
+*   **Pet Owner Web Portal:** A dedicated external portal for pet owners to view medical history, check vaccination statuses, and request appointments.
+*   **Legacy Data Migration Tools:** Bulk-import tools or OCR utilities to digitize legacy paper files automatically.
+*   **Advanced Operational Analytics:** Reports on clinic productivity, patient volume trends, and care completion rates.
+*   **Multi-Branch Support:** Expansion of system architecture to support multi-clinic operations and centralized management.
+
+---
+
+### 4. UNKNOWN (Requires Further Technical & Operational Clarification)
+
+Items that require further analysis, technical discovery, or decision-making with clinic stakeholders during initial setup sprints:
+
+*   **Hardware & Peripheral Integration:** Determining whether direct integration with physical label or tag printers is necessary.
+*   **Hosting & File Storage Limits:** Deciding on final cloud hosting constraints for storing attachments or medical image files.
+*   **Data Export Formats:** Confirming whether medical histories need to be exportable into standardized PDF or CSV formats for external transfers.
+*   **Offline Data Caching:** Assessing the degree of offline resilience needed to handle intermittent clinic Wi-Fi outages.
+
 ## 5. ⁠SoW using Lab 01 format
 
 ## 6. GitHub Issues - General Backlog, user stories, acceptance criteria
