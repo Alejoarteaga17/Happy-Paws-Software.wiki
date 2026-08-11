@@ -1,9 +1,5 @@
 # Statement Of Work
 
-A Statement of Work (SOW) is a narrative description of the required work. It
-stipulates the deliverables or services required to fulfill the contract, and it
-defines the task to be accomplished or services to be delivered in clear,
-concise and meaningful terms. Examples are by ChatGPT.
 
 Contents:
 
@@ -32,333 +28,171 @@ Contents:
   - [Expected start date and completion date](#expected-start-date-and-completion-date)
   - [Sign-off](#sign-off)
 
+# Statement Of Work (SOW)
 
-## Statement of work template
+---
 
+## 1. Introduction
 
 ### Title
-
-The official title of the project.
-
+**Statement of Work for Happy Paws Care Central Internal Web Application**
 
 ### Abstract
-
-Summarize the work, ideally in one paragraph.
-
-Include the most-relevant information about the project, objectives, issues,
-etc.
-
-Example: This Statement of Work (SOW) outlines the objectives, scope,
-deliverables, and timelines for the development and implementation of a new
-customer relationship management (CRM) system for XYZ Corporation. The project
-aims to enhance client interactions, streamline internal processes, and improve
-overall business operations through a customized CRM solution. The vendor will
-be responsible for the full lifecycle of the project, including system design,
-integration, data migration, user training, and post-implementation support. The
-timeline for completion is 12 months, with key milestones and deliverables
-identified at each phase. The total budget for the project is $500,000, with
-payment schedules linked to the completion of specific deliverables. This SOW
-ensures clear expectations, accountability, and performance standards throughout
-the duration of the project.
-
+This Statement of Work (SOW) outlines the objectives, scope, deliverables, roles, and timelines for the design, development, and implementation of **Happy Paws Care Central**, an internal web application for **Happy Paws Veterinary Clinic**. The project aims to eliminate paper-reliant workflows, centralize owner and pet profiles, streamline appointment logging, and automate vaccination tracking. The vendor, **AACCode**, will be responsible for the full software development lifecycle, including system architecture, core MVP development, role-based workflows, unit/system testing, operational documentation, and final handover. The project will run for 13 weeks (from August 6, 2026, to November 5, 2026) with key milestones linked to iterative delivery. The agreed budget and payment terms ensure clear accountability and functional quality before final deployment.
 
 ### Value
-
-Summarize the estimated value of the work, ideally in one paragraph.
-
-Include the most-relevant information about costs, including costs of products,
-services, materials, etc.
-
-If you prefer to provide more information about the value, then add an appendix
-section "Value".
-
-Example: The estimated value of the work outlined in this Statement of Work
-(SOW) is $500,000, covering the full scope of the CRM system development and
-implementation. This cost includes the design, customization, and integration of
-the software, along with data migration, user training, and post-implementation
-support. Additionally, the budget accounts for hardware and software licensing
-fees, professional services for system configuration, and ongoing maintenance
-for the first year. Payments will be made in installments upon the completion of
-key milestones, ensuring alignment with project progress and deliverables. Any
-potential changes or additional requirements will be assessed and billed
-separately, subject to agreement by both parties.
-
+The estimated value of the work outlined in this SOW is based on a fixed project budget designed for the custom development of the **Happy Paws Care Central** MVP. This covers requirements analysis, software architecture, UI/UX design, core module development (Pet/Owner Management, Appointment Logs, and Vaccination Tracking), Role-Based Access Control (RBAC) implementation, QA testing, operational documentation, and post-deployment handover. Payments will be distributed across key project milestones to align expenses with verified project progress. Any scope additions or post-MVP feature expansions beyond this agreement will be subject to a separate Change Request and billed accordingly.
 
 ### Scope
-
-Summarize the range of the work, extent of the work, and parameters of the work,
-ideally in one paragraph.
-
-Include the most-relevant information about any requirements, such as people,
-processes, tools, etc.
-
-If you prefer to provide more information about the value, then add an appendix
-section "Scope".
-
-Example: The scope of this project includes the end-to-end development,
-customization, and deployment of a CRM system for XYZ Corporation, designed to
-improve client management and streamline internal workflows. The work involves
-detailed system design and configuration, data migration from legacy systems,
-integration with existing software platforms, and user training for
-approximately 100 employees across multiple departments. The project will
-require collaboration between the vendor’s development team, XYZ Corporation’s
-IT department, and key business stakeholders. Tools used will include CRM
-software, data migration tools, and training platforms. Additionally, the vendor
-will provide post-launch support for a period of six months to address any
-system issues or updates. The work will be completed in a phased approach, with
-specific deliverables outlined at each stage to ensure project milestones are
-met on time.
-
+The scope of this project encompasses the end-to-end development and deployment of a lightweight, internal web application for Happy Paws Veterinary Clinic. The work includes centralizing pet and owner profiles for rapid search, establishing a structured appointment and clinical notes log, building a care and vaccination status tracking dashboard, and implementing role-based views for Receptionists, Veterinarians, and Clinic Managers. The project requires collaboration between AACCode’s development team and key clinic stakeholders (Pepito Perez and internal staff). Excluded from this phase are e-commerce, payment processing, client-facing portals, active SMS/email notifications, and complex compliance auditing suites. Work will be delivered iteratively following Agile and DataOps practices over a 13-week period.
 
 ### Payment
+The total project fee will be paid in installments tied directly to four major project milestones. An initial deposit of 20% is due upon contract sign-off to initiate requirements gathering and architectural setup. Subsequent payments are structured as follows: 30% upon completion and approval of Core MVP Modules (Pet/Owner & Visit Logging), 30% upon delivery of Vaccination Tracking, RBAC, and QA System Test Cases, and the final 20% upon successful system handover, operational documentation approval, and sign-off. Invoices will be issued upon milestone acceptance and are payable via electronic bank transfer within 15 business days.
 
-Summarize the payment for the work, in one paragraph.
+---
 
-Include the most-relevant budget requirements, payment schedule, transfer
-methods, etc.
-
-If you prefer to provide more information about the payment, then add an
-appendix section "Payment".
-
-Example: The total budget for this project is $500,000, with payments structured
-across five key milestones. An initial payment of 20% ($100,000) will be due
-upon signing the contract to initiate the project. Subsequent payments will be
-made as follows: 30% ($150,000) upon completion of system design and approval,
-20% ($100,000) upon successful integration and data migration, 20% ($100,000)
-after user training and system testing, and the final 10% ($50,000) upon project
-completion and post-launch support handover. Payments will be made via bank
-transfer within 15 days of invoice submission, and invoices will be issued upon
-the successful completion of each milestone. Any changes to the project scope or
-timeline will be subject to additional billing, with prior written approval from
-XYZ Corporation.
-
-
-## Purpose
-
+## 2. Purpose
 
 ### Objectives
+The primary objective of this project is to design, build, and deploy a secure, responsive, lightweight internal web application that replaces Happy Paws Veterinary Clinic’s manual paper files with a centralized digital system.
 
-Describe the objectives of the work: what is to be achieved and delivered by the
-completion of the contract.
+#### Objectives & Key Results (OKRs)
 
-We recommend [Objectives and Key Results
-(OKRs)](http://github.com/joelparkerhenderson/objectives-and-key-results/).
+*   **Objective 1: Digitize Core Clinic Operations & Patient Records**
+    *   *KR 1.1:* 100% of new patient check-ins and appointments recorded digitally during system validation.
+    *   *KR 1.2:* Reduce average pet file lookup time from minutes to under 5 seconds via centralized search (by owner name, phone, or pet tag).
+*   **Objective 2: Enhance Care Continuity & Preventative Tracking**
+    *   *KR 2.1:* Implement a real-time vaccination dashboard highlighting 100% of overdue and upcoming care follow-ups.
+    *   *KR 2.2:* Eliminate paper note variance by introducing standardized clinical note templates for veterinarians.
+*   **Objective 3: Deliver High Quality & Functional Reliability**
+    *   *KR 3.1:* Complete 100% execution of predefined test cases across all core workflows prior to final handover.
+    *   *KR 3.2:* Achieve zero critical security or data-handling vulnerabilities during internal acceptance testing.
 
-Identify the most relevant goals, outcomes, and intended uses of the completed
-work.
+---
 
-Example: The primary objective of this project is to design, develop, and
-implement a customized customer relationship management (CRM) system for XYZ
-Corporation, aimed at enhancing customer interactions, improving data
-management, and streamlining internal workflows. By the completion of the
-contract, the following key deliverables will be achieved: a fully integrated
-CRM platform, migration of existing client data into the new system,
-comprehensive user training for employees, and a seamless transition to ongoing
-system support. The CRM system will be configured to meet the specific needs of
-various departments, including sales, marketing, and customer service, enabling
-improved collaboration, more efficient data access, and enhanced reporting
-capabilities. The successful completion of this project will result in increased
-operational efficiency, better customer insights, and a more cohesive customer
-experience across the organization.
+## 3. Performance
 
+### Key Performance Indicators (KPIs)
 
-### Performance
+Project performance will be monitored through regular progress meetings, deliverable reviews, and technical evaluation against the following metrics:
 
-Describe the performance of the work: how the work is measured, what performance
-indicators are relevant, and what measurements and metrics are relevant.
+#### Business & Operational Metrics
+*   **Record Lookup Efficiency:** Search results for patient/owner queries returned in $< 2$ seconds on the internal network.
+*   **Staff Adoption Rate:** At least 85% of target staff (receptionists and veterinarians) successfully complete simulated daily workflows without escalation during testing.
+*   **Data Integrity Rate:** 100% adherence to defined data structures during form entry and patient profiling.
 
-We recommend [Key Performance Indicators
-(KPIs)](http://github.com/joelparkerhenderson/key-performance-indicator/).
+#### Technical & System Performance Metrics
+*   **System Availability / Uptime:** Target of 99.5% uptime during operating clinic hours.
+*   **Page Load Time:** Dashboard and patient profile pages load in $< 3$ seconds under standard operational load.
+*   **Test Case Pass Rate:** Minimum of 95% pass rate across all documented test scenarios prior to final sign-off.
 
-Identify the most-relevant performance measurements and metrics, for the
-business aspects (e.g. net revenue, customer satisfaction) and for the technical
-aspects (e.g. average daily users, percent uptime).
+---
 
-Example: The performance of this project will be measured through a combination
-of business and technical indicators to ensure that the CRM system meets both
-functional requirements and organizational goals. Performance will be monitored
-through regular status meetings, user feedback, and system reports. Adjustments
-and optimizations will be made as needed to meet or exceed these agreed-upon
-metrics.
-
-Example business performance metrics:
-
-* Customer Satisfaction: A customer satisfaction score of 85% or higher should
-  be achieved through internal surveys measuring satisfaction with the CRM’s
-  ease of use, functionality, and overall impact on service delivery.
-
-* Net Revenue Impact: The CRM system should contribute to a 15% increase in lead
-  conversion rates and a 10% increase in customer retention within the first
-  year, as a result of more personalized customer management and streamlined
-  processes.
-
-Example system performance metrics:
-
-* Uptime: The CRM system must maintain at least 99.9% uptime during operation to
-  ensure business continuity.
-
-* Response Time: System response time should be less than 3 seconds for all user
-  actions, other than batch data processing, ensuring smooth user interactions.
-
-* Data Accuracy: Migration of existing customer data must achieve at least 98%
-  accuracy with no data loss.
-
-* User Adoption: At least 90% of end-users should be actively using the CRM
-  within 30 days post-implementation.
-
-
-## Who does what
-
+## 4. Who Does What
 
 ### People
 
-Identify all the people who are involved a.k.a. the participants a.k.a. the
-stakeholders.
+#### Client Side — Happy Paws Veterinary Clinic
+*   **Pepito Perez** — Primary Contact / Client Stakeholder
+    *   *Location:* EAFIT University
+    *   *Phone:* +57...
+    *   *Email:* ...@eafit.edu.co
 
-Include employees, contractors, consultants, partners, vendors, customers,
-auditors, investors, advisors, etc., and provide relevant contact information,
-such as phone numbers, email addresses, messaging usernames, web links,
-availability hours, etc.
+#### Vendor Side — AACCode (Software Solutions SAS)
+*   **Camila Vélez** — Software Engineer / Team Member
+    *   *Location:* EAFIT University
+*   **Alejandra Suarez** — Software Engineer / Team Member
+    *   *Location:* EAFIT University
+*   **Alejandro Arteaga** — Primary Lead / Software Engineer
+    *   *Location:* EAFIT University
+    *   *Phone:* +57...
+    *   *Email:* aarteagah@eafit.edu.co
 
-We suggest creating a document named "people" that contains this information,
-then continuously improving it.
-
+---
 
 ### Roles
 
-Identify the roles that are involved.
+*   **Client Project Lead (Pepito Perez):** Represents clinic interests, provides domain requirements, approves deliverables, and coordinates internal feedback.
+*   **Software Development Lead (Alejandro Arteaga):** Manages overall technical execution, client communication, architecture, and project delivery.
+*   **Software Developers / QA Engineers (Camila Vélez, Alejandra Suarez):** Responsible for frontend/backend feature implementation, database modeling, UI integration, test case creation, and technical documentation.
+*   **Clinic End-Users (Receptionists, Veterinarians, Clinic Managers):** Participate in workflow validation, provide feedback during operational test reviews, and execute acceptance testing.
 
-Include employee roles, contractor roles, consultant roles, partner roles,
-vendor roles, customer roles, auditor roles, investor roles, advisor roles,
-etc., and provide relevant role information, such as what the role does, its
-capabilities and limits, etc.
+---
 
-We suggest creating a document named "roles" that contains this information,
-then continuously improving it.
+### Responsibilities (RACIO Matrix)
 
+> **Legend:**  
+> **R** = Responsible (Does the work) | **A** = Accountable (Approves work) | **C** = Consulted (Provides input) | **I** = Informed (Kept updated) | **O** = Omitted (Not involved)
 
-### Responsibilities
+| Area of Responsibility / Task | Client Lead (Pepito Perez) | Dev Lead (A. Arteaga) | Dev Team (C. Vélez, A. Suarez) | Clinic Staff |
+| :--- | :---: | :---: | :---: | :---: |
+| **Requirements Clarification** | A | R | C | C |
+| **System Architecture & DB Design** | I | A | R | O |
+| **Pet & Owner Management Module** | I | A | R | I |
+| **Appointment & Notes Logging** | I | A | R | C |
+| **Vaccination Tracking Module** | I | A | R | C |
+| **Role-Based Access Control (RBAC)**| I | A | R | O |
+| **Test Cases & Operational Docs** | C | A | R | I |
+| **User Acceptance Testing (UAT)** | A | C | C | R |
+| **Final Deployment & Handover** | A | R | R | I |
 
-Identify the responsibilities that are involved.
+---
 
-We recommend using a responsibility assignment matrix (RAM) a.k.a. linear
-responsibility chart (LRC).
-
-We suggest creating a document named "responsibilities" that contains this
-information, then continuously improving it. We use a RAM called a RACIO matrix.
-The matrix columns are roles. The matrix rows are areas of responsibility, such
-as task groupings. The matrix cells are role-task assignments. A matrix cell
-indicates the role-responsibility assignment as one of Responsible, Accountable,
-Consultable, Informable, Omittable. A matrix cell may also provide any
-assignment notes and details.
-
-
-## Context
-
+## 5. Context
 
 ### Present
+Happy Paws Veterinary Clinic currently relies on manual paper files to maintain pet medical histories, record appointment outcomes, and track preventative care schedules. This legacy workflow introduces operational bottlenecks: receptionists lose time physically locating folders, veterinarians record clinical notes in fragmented formats, and missed vaccination follow-ups lead to lost recurring care opportunities. 
 
-Identify how the work is involved with the overall organization, its objectives,
-its projects, and its industry.
-
-Describe the organization, end users, bibliography, references, technical
-experts in the field, etc.
-
-Include anything that will assist the contractor in formulating a good bid, and
-the client in achieving shared understanding.
-
+The **Happy Paws Care Central** project introduces a modern, lightweight digital solution to eliminate paper dependence, centralize records, and streamline workflows without overburdening staff with unnecessary system complexity.
 
 ### Future
+While the initial MVP focuses strictly on core internal clinic workflows, the application is designed with a scalable architecture to support future expansions, including:
+*   Automated SMS and email notification triggers for client appointment reminders.
+*   A client-facing pet owner portal for remote record viewing and appointment requests.
+*   Data import utilities for historical paper archive digitizing.
+*   Multi-branch support should the clinic expand to additional physical locations.
 
-Describe how the work relates to the future, such as of the project,
-organization, industry, etc.
+---
 
-Identify any relevant future roadmaps, future objectives, future work, etc.
-
-Identify any relevant future people, such as follow-on participants, potential
-upcoming stakeholders, etc.
-
-
-
-## Planning
-
+## 6. Planning
 
 ### Requirements
 
-Describe the tasks or activities to be performed by the contractor.
+AACCode will complete the following tasks and deliver the associated milestones:
 
-Include a detailed description of what is required for each of the identified
-deliverables.
+| Deliverable / Task | Description & Criteria for Completion | Method of Acceptance |
+| :--- | :--- | :--- |
+| **D1: Requirements & System Design** | Detailed functional architecture, database schemas, and wireframes for RBAC interfaces. | Written approval from Client Lead. |
+| **D2: Pet & Owner Management** | Module for creating, updating, and searching client and pet profiles via name, phone, or tag. | Feature demonstration & test execution. |
+| **D3: Appointment & Notes Log** | Formatted logging module for visit reasons, veterinarian notes, and medical records. | Feature demonstration & test execution. |
+| **D4: Vaccination Tracker Dashboard** | Dashboard highlighting upcoming and overdue vaccinations/follow-ups with status tags. | Feature demonstration & test execution. |
+| **D5: RBAC & Security Integration** | Implementation of distinct permissions and views for Receptionist, Vet, and Manager roles. | Security verification & test execution. |
+| **D6: Test Cases & Operational Manual** | Documented QA test suite, data privacy operational protocols, and end-user guide. | Document review and sign-off. |
+| **D7: Final Handover & Deployment** | Deployment to agreed staging/hosting environment and verified core user flows. | Final Sign-off Document signature. |
 
-Provide sufficient information so that all parties will be able to understand
-what signals completion of a phase, or milestone, or deliverable.
+---
 
-In most situations, this section will identify what methodology and sequence
-each of the deliverables will need to meet, how the deliverable will need to be
-delivered and what will be the relationship of one deliverable with another.
-This section will provide information on the language, format, version and
-content requirements for each task or activity and each deliverable or milestone
-in the work.
+## 7. Other Terms and Conditions
 
-It will also reference the Schedule and Estimated Level of Effort expected for
-completion of the work; any Specifications or Standards which will be used; and
-the Method and Source of Acceptance which will be applied by the Client to the
-deliverables. This information may help to establish a progress payment
-schedule.
+### Client's Obligations
+To ensure project delivery within the scheduled timeline, Happy Paws Veterinary Clinic agrees to:
+*   Maintain the availability of **Pepito Perez** (or an authorized representative) for weekly check-ins and timely feedback.
+*   Provide sample (anonymized) paper records and sample data structures within 5 business days of project kickoff.
+*   Provide feedback or sign-off on delivered deliverables within five (5) working days of receipt.
+*   Facilitate access to target end-users (receptionists, veterinarians) for operational testing and feedback sessions.
+*   Ensure the clinic's local infrastructure meets basic Wi-Fi connectivity standards for browser-based access.
 
-You may see all this information included in a table and/or text.
+---
 
+## 8. Schedule
 
-## Other terms and conditions
-
-
-### Client's obligations
-
-Identify the access to facilities, the loan or use of Furnished Equipment, the
-access to documentation, networks, etc. which Client will provide to the
-Contractor. 
-
-The following are examples of the contents that may be included under this
-heading:
-
-* Ensure availability of staff with whom the contractor may need to consult.
-
-* Access to the Client's policies, procedures, publications, reports, studies,
-  etc.
-
-* Access to appropriate guidelines, standards, industry regulations.
-  
-* Provide comments on draft reports within five working days from receipt of
-  report.
-
-* Schedule events such as meetings, calls, conferences, if required.
-
-* Provide applicable documentation.
-
-
-## Schedule
-
-
-### Expected start date and completion date
-
-Identify the period in which the work is to be performed.
-
-More details are provided in the section of the SOW which identify the specific
-schedule which will be required for completion of the work.
-
-Example language:
-
-* The services of the Contractor will be required for a period of approximately
-  (weeks, months or years), commencing on or about (day, month, year), and with
-  expected completion on or about (day, month, year).
-
-This section may also specify allowable time for work, such as number of hours
-that can be billed per day, week, month, etc.
+### Expected Start Date and Completion Date
+*   **Estimated Start Date:** August 6, 2026
+*   **Estimated Finish Date:** November 5, 2026
+*   **Total Duration:** 13 Weeks (Iterative Agile Cycle)
 
 
 ### Sign-off
-
-The following phrase will appear at the end of each Statement of Work:
 
 NOTE: Before signing the Statement of Work, if you have any questions or
 concerns, please call the Work Authority indicated above to negotiate any
