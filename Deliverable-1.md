@@ -179,6 +179,6 @@ Items that require further analysis, technical discovery, or decision-making wit
 
 
 ## ⁠10. Data model - Entity relationship diagram
-<img width="580" height="711" alt="WhatsApp Image 2026-08-11 at 8 12 16 PM" src="https://github.com/user-attachments/assets/02cf1cbd-38c4-461a-957e-70de8c2c5ad9" />
+<img width="580" alt="WhatsApp Image 2026-08-11 at 8 12 16 PM" src="https://github.com/user-attachments/assets/02cf1cbd-38c4-461a-957e-70de8c2c5ad9" />
 
 ## 11. UI Mockups
