@@ -163,6 +163,7 @@ Items that require further analysis, technical discovery, or decision-making wit
 *   **Offline Data Caching:** Assessing the degree of offline resilience needed to handle intermittent clinic Wi-Fi outages.
 
 ## 5. ⁠SoW using Lab 01 format
+Statement Of Work(SoW)
 
 ## 6. GitHub Issues - General Backlog, user stories, acceptance criteria
 
