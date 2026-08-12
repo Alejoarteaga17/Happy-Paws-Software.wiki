@@ -166,6 +166,7 @@ Items that require further analysis, technical discovery, or decision-making wit
 [Statement Of Work](SoW)
 
 ## 6. GitHub Issues - General Backlog, user stories, acceptance criteria
+[Backlog]()
 
 ## 7. Architecture diagram
 
