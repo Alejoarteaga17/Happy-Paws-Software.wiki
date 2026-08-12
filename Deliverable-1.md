@@ -166,12 +166,12 @@ Items that require further analysis, technical discovery, or decision-making wit
 [Statement Of Work](SoW)
 
 ## 6. GitHub Issues - General Backlog, user stories, acceptance criteria
-[Backlog]()
+[Backlog](https://github.com/users/Alejoarteaga17/projects/13)
 
 ## 7. Architecture diagram
 
 ## 8. Diagram of use cases
-<img width="2929" height="2179" alt="image" src="https://github.com/user-attachments/assets/e7d796d6-ec39-44c9-8d99-bbc6308178ae" />
+<img width="2929" alt="image" src="https://github.com/user-attachments/assets/e7d796d6-ec39-44c9-8d99-bbc6308178ae" />
 
 
 ## 9. Component diagram
