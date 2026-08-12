@@ -182,3 +182,4 @@ Items that require further analysis, technical discovery, or decision-making wit
 <img width="580" alt="WhatsApp Image 2026-08-11 at 8 12 16 PM" src="https://github.com/user-attachments/assets/02cf1cbd-38c4-461a-957e-70de8c2c5ad9" />
 
 ## 11. UI Mockups
+[Mockups](https://lovable.dev/preview/s6ZZR7cG0dvnktI2SYvQn1XdZqdVbLAJ)
