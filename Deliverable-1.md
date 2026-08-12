@@ -214,3 +214,4 @@ Items that require further analysis, technical discovery, or decision-making wit
 
 
 ## 11. UI Mockups
+[Mockups](https://lovable.dev/preview/0pk5jZ5vXoi8ojCgEJfBZA2P9FAO4rJg)
