@@ -97,20 +97,55 @@ To ensure clear project boundaries and a focused MVP delivery, the following fea
 
 ### Overview
 
-The Happy Paws Care Central project follows a structured 17-week iterative development cycle designed to transition the clinic from paper-based operations to a fully tested digital web application. 
-- The timeline integrates Agile and DataOps principles, organized into distinct phases: Initial Requirements & Setup, Core MVP Feature Sprints, Testing & Validation, and Final Handover with Documentation. 
-- This ensures early delivery of critical workflows—such as pet records and vaccination tracking—while leaving dedicated buffer time for staff testing and operational training.
+The development of **Happy Paws Care Central** follows a structured **13-week iterative Agile cycle** divided into four major phases. This approach ensures early validation of critical workflows—such as Owner/Pet lookup and Visit logging—while reserving dedicated time for QA testing, operational documentation, and user acceptance testing (UAT) prior to final deployment.
 
-### Milestones 
-|  1 |  2 | 3  |
-|---|---|---|
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
+---
+
+### Project Phases & Sprint Breakdown
+
+#### Phase 1: Requirements Analysis & System Setup (Weeks 1–2 | Aug 06 – Aug 20)
+*   **Focus:** Environment setup, technical architecture, and requirement alignment.
+*   **Key Activities:**
+    *   Initialize GitHub repository, folder structure, and development environments.
+    *   Define database schema (ERD) for `Owners`, `Pets`, `Appointments`, `Vaccinations`, and `Users`.
+    *   Establish Sensitive Data Handling Guidelines (`/docs/sensitive-data-policy.md`).
+
+#### Phase 2: Core MVP Feature Development (Weeks 3–9 | Aug 21 – Oct 08)
+*   **Focus:** Iterative development of core application modules.
+*   **Key Activities:**
+    *   **(Weeks 3–4):** Pet & Owner Management module (Create, edit, search owners/pets).
+    *   **(Weeks 5–6):** Appointment Logging & Clinical Notes interface.
+    *   **(Weeks 7–8):** Automated Vaccination Status Tracking Dashboard & Static Reminders UI.
+    *   **(Week 9):** Role-Based Access Control (RBAC) implementation (Receptionist, Vet, Manager).
+
+#### Phase 3: Testing, QA & Staging Deployment (Weeks 10–11 | Oct 09 – Oct 23)
+*   **Focus:** Quality validation and user acceptance setup.
+*   **Key Activities:**
+    *   Deploy MVP application to a staging cloud environment populated with sample data.
+    *   Execute End-to-End (E2E) test cases covering all primary workflows (lookup, visit logs, care tracking).
+    *   Conduct bug triage and fix critical issues (targeting $\ge 95\%$ test pass rate).
+
+#### Phase 4: Final Handover & Operational Sign-off (Weeks 12–13 | Oct 24 – Nov 05)
+*   **Focus:** Training, operational documentation, and project completion.
+*   **Key Activities:**
+    *   Conduct User Acceptance Testing (UAT) review with Pepito Perez and clinic staff.
+    *   Deliver end-user operational guides and system test reports.
+    *   Obtain official client sign-off and execute final handover.
+
+---
+
+### Key Project Milestones
+
+| Milestone ID | Target Date | Milestone Name | Description & Key Deliverable |
+| :---: | :---: | :--- | :--- |
+| **M1** | **Aug 20, 2026** | **Setup & Architecture** | Repository initialized, ERD finalized, and `.env` template configured. |
+| **M2** | **Sep 03, 2026** | **Pet & Owner Module** | Owner registration and dynamic search lookup ($< 2$s) fully functional. |
+| **M3** | **Sep 17, 2026** | **Clinical Visit Logging** | Standardized appointment notes interface completed and linked to pet profiles. |
+| **M4** | **Oct 01, 2026** | **Care Tracker & RBAC** | Vaccination dashboard with status badges and RBAC permissions integrated. |
+| **M5** | **Oct 23, 2026** | **Staging & QA Completion** | App deployed to staging URL with $>95\%$ E2E test case pass rate. |
+| **M6** | **Nov 05, 2026** | **Final Project Handover** | Operational documentation delivered, UAT approved, and contract signed off. |
 
 
-### Deployment
 
 </details>
 
@@ -163,23 +198,19 @@ Items that require further analysis, technical discovery, or decision-making wit
 *   **Offline Data Caching:** Assessing the degree of offline resilience needed to handle intermittent clinic Wi-Fi outages.
 
 ## 5. ⁠SoW using Lab 01 format
-[Statement Of Work](SoW)
 
 ## 6. GitHub Issues - General Backlog, user stories, acceptance criteria
-[Backlog](https://github.com/users/Alejoarteaga17/projects/13)
 
 ## 7. Architecture diagram
 
 ## 8. Diagram of use cases
-<img width="2929" alt="image" src="https://github.com/user-attachments/assets/e7d796d6-ec39-44c9-8d99-bbc6308178ae" />
+<img width="879" height="649" alt="image" src="https://github.com/user-attachments/assets/1f25b67d-8cb6-44b7-955f-d6b14bcb7993" />
 
 
 ## 9. Component diagram
-<img width="2352" alt="image" src="https://github.com/user-attachments/assets/1a6b241d-37f6-4112-91e7-c4981f1ed40e" />
-
 
 ## ⁠10. Data model - Entity relationship diagram
-<img width="580" alt="WhatsApp Image 2026-08-11 at 8 12 16 PM" src="https://github.com/user-attachments/assets/02cf1cbd-38c4-461a-957e-70de8c2c5ad9" />
+<img width="458" height="606" alt="image" src="https://github.com/user-attachments/assets/6a9ddcce-b0d6-4680-b282-b62a5174d7a4" />
+
 
 ## 11. UI Mockups
-[Mockups](https://lovable.dev/preview/s6ZZR7cG0dvnktI2SYvQn1XdZqdVbLAJ)
