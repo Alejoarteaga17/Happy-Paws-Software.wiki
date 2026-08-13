@@ -213,7 +213,16 @@ Items that require further analysis, technical discovery, or decision-making wit
 
 
 
-## 9. Component diagram
+## 9. C3 Diagram
+
+### 9.1 Context Diagram
+<img width="718" height="650" alt="TPD9Rzj038Nl-XMi3uKDU461ddfAuGHD0ASrd0qz2UCHRGqoYq2ExBg_lfoH72WnUjDi_CZtdguuAegjip1Q1X_nJoolZTgJSkMjQffJkLP77XMVZDUshH3g61l-jbYGEixt9jRjjcKadPxwEDV1BHghV2euurXPirqilyxMQUlfVhLmYYEIR9KzRDx8pQ9OVV_zw-cnVBbxl2rNDpzkVbwF9qKHJRG83oTvuw1_07rtC5xX0IrycS0…" src="https://github.com/user-attachments/assets/105efa33-2b62-49d2-8555-32cb5aaee51e" />
+
+
+### 9.2 Content Diagram
+<img width="718" height="1248" alt="bLJ1Rjiu4BthAsPziW7R0XPxsbDT9zscS1ArSbhiIQ2fiSGDHGeaPTLOzD_xA2cEM_HI7mIBcfatRzuRll51kD0rccPRQu9GXbrneqJbH5Ey5srxBZBH-rdoXp9IToLJ7KBh_qvJ9_frfKBT7JhFJYAPJLXBswIj5YQMNFbGQdL8jt-jidZqTBzB6-43EnmL5xXrYzWasMt-VNpQ5r_kzk-BtUq_jmytyqMI11KqqoMMfjPelkCJQ_f…" src="https://github.com/user-attachments/assets/177ec0c2-19c3-45c7-a39c-49b1ff77ac47" />
+
+### 9.3 Components Diagram
 <img width="2352" alt="image" src="https://github.com/user-attachments/assets/bf40e7e8-0892-460d-8a41-c925a20c7254" />
 
 
