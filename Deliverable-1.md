@@ -207,9 +207,13 @@ Items that require further analysis, technical discovery, or decision-making wit
 
 ## 8. Diagram of use cases
 <img width="879" height="649" alt="image" src="https://github.com/user-attachments/assets/1f25b67d-8cb6-44b7-955f-d6b14bcb7993" />
+<img width="2929" alt="image" src="https://github.com/user-attachments/assets/98410828-07aa-4859-b132-041861f0bf14" />
+
 
 
 ## 9. Component diagram
+<img width="2352" alt="image" src="https://github.com/user-attachments/assets/bf40e7e8-0892-460d-8a41-c925a20c7254" />
+
 
 ## ⁠10. Data model - Entity relationship diagram
 <img width="458" height="606" alt="image" src="https://github.com/user-attachments/assets/6a9ddcce-b0d6-4680-b282-b62a5174d7a4" />
