@@ -204,7 +204,7 @@ Items that require further analysis, technical discovery, or decision-making wit
 [Backlog](https://github.com/users/Alejoarteaga17/projects/13)
 
 ## 7. Architecture diagram
-<img width="1137" alt="image" src="https://github.com/user-attachments/assets/0efd12c5-0606-475b-9668-cdb92f1fec1c" />
+<img width="2572" alt="image" src="https://github.com/user-attachments/assets/e08210eb-c49d-409e-974a-ac196ea1bd72" />
 
 
 ## 8. Diagram of use cases
