@@ -9,37 +9,3 @@ This college project aims to digitize and streamline the clinic’s daily operat
         
         
         
-        
-      
-Edit message
-Save page
-Footer
-
-
-
-        © 2026 GitHub, Inc.
-      
-Footer navigation
-
-Terms
-          
-Privacy
-          
-Security
-          
-Status
-          
-Community
-          
-Docs
-          
-Contact
-          
-
-       Manage cookies
-    
-  
-
-      Do not share my personal information
-    
-  
