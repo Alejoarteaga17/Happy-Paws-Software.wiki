@@ -7,7 +7,7 @@
 - Crear el prototipo visual de la aplicacion.
 - Definir el statement of work.
 
-
+---
 ## Semana del 13 al 19 de agosto
 
 ### Objetivos completados
